@@ -1,0 +1,3212 @@
+[
+    {
+        "phrase": "wifi on karo",
+        "commandId": "WIFI_ON",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "wifi chalu karo",
+        "commandId": "WIFI_ON",
+        "language": "hi",
+        "category": "hardware"
+    },
+    {
+        "phrase": "wifi on kar",
+        "commandId": "WIFI_ON",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "wifi enable karo",
+        "commandId": "WIFI_ON",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "turn on wifi",
+        "commandId": "WIFI_ON",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "enable wifi",
+        "commandId": "WIFI_ON",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "wifi start karo",
+        "commandId": "WIFI_ON",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "wifi band karo",
+        "commandId": "WIFI_OFF",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "wifi off karo",
+        "commandId": "WIFI_OFF",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "turn off wifi",
+        "commandId": "WIFI_OFF",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "disable wifi",
+        "commandId": "WIFI_OFF",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "wifi off kar",
+        "commandId": "WIFI_OFF",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "wifi ka status batao",
+        "commandId": "WIFI_STATUS",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "wifi on hai",
+        "commandId": "WIFI_STATUS",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "bluetooth on karo",
+        "commandId": "BLUETOOTH_ON",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "bluetooth chalu karo",
+        "commandId": "BLUETOOTH_ON",
+        "language": "hi",
+        "category": "hardware"
+    },
+    {
+        "phrase": "turn on bluetooth",
+        "commandId": "BLUETOOTH_ON",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "enable bluetooth",
+        "commandId": "BLUETOOTH_ON",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "bluetooth off karo",
+        "commandId": "BLUETOOTH_OFF",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "bluetooth band karo",
+        "commandId": "BLUETOOTH_OFF",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "turn off bluetooth",
+        "commandId": "BLUETOOTH_OFF",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "disable bluetooth",
+        "commandId": "BLUETOOTH_OFF",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "flashlight on karo",
+        "commandId": "FLASHLIGHT_ON",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "torch on karo",
+        "commandId": "FLASHLIGHT_ON",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "torch jala do",
+        "commandId": "FLASHLIGHT_ON",
+        "language": "hi",
+        "category": "hardware"
+    },
+    {
+        "phrase": "turn on flashlight",
+        "commandId": "FLASHLIGHT_ON",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "turn on torch",
+        "commandId": "FLASHLIGHT_ON",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "flashlight off karo",
+        "commandId": "FLASHLIGHT_OFF",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "torch off karo",
+        "commandId": "FLASHLIGHT_OFF",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "torch bujha do",
+        "commandId": "FLASHLIGHT_OFF",
+        "language": "hi",
+        "category": "hardware"
+    },
+    {
+        "phrase": "turn off flashlight",
+        "commandId": "FLASHLIGHT_OFF",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "turn off torch",
+        "commandId": "FLASHLIGHT_OFF",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "volume badhao",
+        "commandId": "VOLUME_UP",
+        "language": "hi",
+        "category": "hardware"
+    },
+    {
+        "phrase": "volume up karo",
+        "commandId": "VOLUME_UP",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "volume increase karo",
+        "commandId": "VOLUME_UP",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "increase volume",
+        "commandId": "VOLUME_UP",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "turn up volume",
+        "commandId": "VOLUME_UP",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "volume kam karo",
+        "commandId": "VOLUME_DOWN",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "volume down karo",
+        "commandId": "VOLUME_DOWN",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "decrease volume",
+        "commandId": "VOLUME_DOWN",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "turn down volume",
+        "commandId": "VOLUME_DOWN",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "volume full karo",
+        "commandId": "VOLUME_FULL",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "volume max karo",
+        "commandId": "VOLUME_FULL",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "maximum volume",
+        "commandId": "VOLUME_FULL",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "phone mute karo",
+        "commandId": "VOLUME_MUTE",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "mute karo",
+        "commandId": "VOLUME_MUTE",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "awaaz band karo",
+        "commandId": "VOLUME_MUTE",
+        "language": "hi",
+        "category": "hardware"
+    },
+    {
+        "phrase": "mute phone",
+        "commandId": "VOLUME_MUTE",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "brightness badhao",
+        "commandId": "BRIGHTNESS_UP",
+        "language": "hi",
+        "category": "hardware"
+    },
+    {
+        "phrase": "brightness up karo",
+        "commandId": "BRIGHTNESS_UP",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "increase brightness",
+        "commandId": "BRIGHTNESS_UP",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "brightness kam karo",
+        "commandId": "BRIGHTNESS_DOWN",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "decrease brightness",
+        "commandId": "BRIGHTNESS_DOWN",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "brightness full karo",
+        "commandId": "BRIGHTNESS_FULL",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "brightness low karo",
+        "commandId": "BRIGHTNESS_LOW",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "battery kitni hai",
+        "commandId": "BATTERY_STATUS",
+        "language": "hi",
+        "category": "hardware"
+    },
+    {
+        "phrase": "battery status",
+        "commandId": "BATTERY_STATUS",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "battery level batao",
+        "commandId": "BATTERY_STATUS",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "how much battery",
+        "commandId": "BATTERY_STATUS",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "battery percentage",
+        "commandId": "BATTERY_STATUS",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "dnd on karo",
+        "commandId": "DND_ON",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "do not disturb on karo",
+        "commandId": "DND_ON",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "turn on dnd",
+        "commandId": "DND_ON",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "dnd off karo",
+        "commandId": "DND_OFF",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "turn off dnd",
+        "commandId": "DND_OFF",
+        "language": "en",
+        "category": "hardware"
+    },
+    {
+        "phrase": "auto rotate on karo",
+        "commandId": "AUTO_ROTATE_ON",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "auto rotate off karo",
+        "commandId": "AUTO_ROTATE_OFF",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "airplane mode on karo",
+        "commandId": "AIRPLANE_ON",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "flight mode on karo",
+        "commandId": "AIRPLANE_ON",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "airplane mode off karo",
+        "commandId": "AIRPLANE_OFF",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "hotspot on karo",
+        "commandId": "HOTSPOT_ON",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "hotspot off karo",
+        "commandId": "HOTSPOT_OFF",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "location on karo",
+        "commandId": "LOCATION_ON",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "gps on karo",
+        "commandId": "LOCATION_ON",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "location off karo",
+        "commandId": "LOCATION_OFF",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "mobile data on karo",
+        "commandId": "MOBILE_DATA_ON",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "data on karo",
+        "commandId": "MOBILE_DATA_ON",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "mobile data off karo",
+        "commandId": "MOBILE_DATA_OFF",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "data off karo",
+        "commandId": "MOBILE_DATA_OFF",
+        "language": "hinglish",
+        "category": "hardware"
+    },
+    {
+        "phrase": "kitne baje hain",
+        "commandId": "TELL_TIME",
+        "language": "hi",
+        "category": "utility"
+    },
+    {
+        "phrase": "time kya hai",
+        "commandId": "TELL_TIME",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "time batao",
+        "commandId": "TELL_TIME",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "what time is it",
+        "commandId": "TELL_TIME",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "tell me the time",
+        "commandId": "TELL_TIME",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "aaj kya date hai",
+        "commandId": "TELL_DATE",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "date batao",
+        "commandId": "TELL_DATE",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "what is the date",
+        "commandId": "TELL_DATE",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "aaj kya din hai",
+        "commandId": "TELL_DATE",
+        "language": "hi",
+        "category": "utility"
+    },
+    {
+        "phrase": "photo le lo",
+        "commandId": "TAKE_PHOTO",
+        "language": "hi",
+        "category": "utility"
+    },
+    {
+        "phrase": "photo khicho",
+        "commandId": "TAKE_PHOTO",
+        "language": "hi",
+        "category": "utility"
+    },
+    {
+        "phrase": "take photo",
+        "commandId": "TAKE_PHOTO",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "take a picture",
+        "commandId": "TAKE_PHOTO",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "selfie lo",
+        "commandId": "TAKE_SELFIE",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "selfie khicho",
+        "commandId": "TAKE_SELFIE",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "take selfie",
+        "commandId": "TAKE_SELFIE",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "video recording start karo",
+        "commandId": "START_VIDEO",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "start recording",
+        "commandId": "START_VIDEO",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "video recording band karo",
+        "commandId": "STOP_VIDEO",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "stop recording",
+        "commandId": "STOP_VIDEO",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "screen padho",
+        "commandId": "READ_SCREEN",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "screen read karo",
+        "commandId": "READ_SCREEN",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "kya hai screen par",
+        "commandId": "READ_SCREEN",
+        "language": "hi",
+        "category": "screen"
+    },
+    {
+        "phrase": "read the screen",
+        "commandId": "READ_SCREEN",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "what is on screen",
+        "commandId": "READ_SCREEN",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "kya hai yahan",
+        "commandId": "READ_SCREEN",
+        "language": "hi",
+        "category": "screen"
+    },
+    {
+        "phrase": "buttons dikhao",
+        "commandId": "LIST_CLICKABLES",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "list clickables",
+        "commandId": "LIST_CLICKABLES",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "kya kya daba sakte hain",
+        "commandId": "LIST_CLICKABLES",
+        "language": "hi",
+        "category": "screen"
+    },
+    {
+        "phrase": "ghar jao",
+        "commandId": "GO_HOME",
+        "language": "hi",
+        "category": "navigation"
+    },
+    {
+        "phrase": "home jao",
+        "commandId": "GO_HOME",
+        "language": "hinglish",
+        "category": "navigation"
+    },
+    {
+        "phrase": "go home",
+        "commandId": "GO_HOME",
+        "language": "en",
+        "category": "navigation"
+    },
+    {
+        "phrase": "home screen",
+        "commandId": "GO_HOME",
+        "language": "en",
+        "category": "navigation"
+    },
+    {
+        "phrase": "peeche jao",
+        "commandId": "GO_BACK",
+        "language": "hi",
+        "category": "navigation"
+    },
+    {
+        "phrase": "back jao",
+        "commandId": "GO_BACK",
+        "language": "hinglish",
+        "category": "navigation"
+    },
+    {
+        "phrase": "go back",
+        "commandId": "GO_BACK",
+        "language": "en",
+        "category": "navigation"
+    },
+    {
+        "phrase": "recent apps",
+        "commandId": "RECENT_APPS",
+        "language": "en",
+        "category": "navigation"
+    },
+    {
+        "phrase": "recent apps dikhao",
+        "commandId": "RECENT_APPS",
+        "language": "hinglish",
+        "category": "navigation"
+    },
+    {
+        "phrase": "notifications dikhao",
+        "commandId": "OPEN_NOTIFICATIONS",
+        "language": "hinglish",
+        "category": "navigation"
+    },
+    {
+        "phrase": "open notifications",
+        "commandId": "OPEN_NOTIFICATIONS",
+        "language": "en",
+        "category": "navigation"
+    },
+    {
+        "phrase": "notification bar kholo",
+        "commandId": "OPEN_NOTIFICATIONS",
+        "language": "hinglish",
+        "category": "navigation"
+    },
+    {
+        "phrase": "neeche scroll karo",
+        "commandId": "SCROLL_DOWN",
+        "language": "hinglish",
+        "category": "navigation"
+    },
+    {
+        "phrase": "scroll down",
+        "commandId": "SCROLL_DOWN",
+        "language": "en",
+        "category": "navigation"
+    },
+    {
+        "phrase": "upar scroll karo",
+        "commandId": "SCROLL_UP",
+        "language": "hinglish",
+        "category": "navigation"
+    },
+    {
+        "phrase": "scroll up",
+        "commandId": "SCROLL_UP",
+        "language": "en",
+        "category": "navigation"
+    },
+    {
+        "phrase": "phone lock karo",
+        "commandId": "LOCK_SCREEN",
+        "language": "hinglish",
+        "category": "navigation"
+    },
+    {
+        "phrase": "lock screen",
+        "commandId": "LOCK_SCREEN",
+        "language": "en",
+        "category": "navigation"
+    },
+    {
+        "phrase": "screen lock karo",
+        "commandId": "LOCK_SCREEN",
+        "language": "hinglish",
+        "category": "navigation"
+    },
+    {
+        "phrase": "gaana bajao",
+        "commandId": "MEDIA_PLAY",
+        "language": "hi",
+        "category": "media"
+    },
+    {
+        "phrase": "music play karo",
+        "commandId": "MEDIA_PLAY",
+        "language": "hinglish",
+        "category": "media"
+    },
+    {
+        "phrase": "play music",
+        "commandId": "MEDIA_PLAY",
+        "language": "en",
+        "category": "media"
+    },
+    {
+        "phrase": "gaana roko",
+        "commandId": "MEDIA_PAUSE",
+        "language": "hi",
+        "category": "media"
+    },
+    {
+        "phrase": "music pause karo",
+        "commandId": "MEDIA_PAUSE",
+        "language": "hinglish",
+        "category": "media"
+    },
+    {
+        "phrase": "pause",
+        "commandId": "MEDIA_PAUSE",
+        "language": "en",
+        "category": "media"
+    },
+    {
+        "phrase": "agla gaana",
+        "commandId": "MEDIA_NEXT",
+        "language": "hi",
+        "category": "media"
+    },
+    {
+        "phrase": "next song",
+        "commandId": "MEDIA_NEXT",
+        "language": "en",
+        "category": "media"
+    },
+    {
+        "phrase": "next track",
+        "commandId": "MEDIA_NEXT",
+        "language": "en",
+        "category": "media"
+    },
+    {
+        "phrase": "pichla gaana",
+        "commandId": "MEDIA_PREVIOUS",
+        "language": "hi",
+        "category": "media"
+    },
+    {
+        "phrase": "previous song",
+        "commandId": "MEDIA_PREVIOUS",
+        "language": "en",
+        "category": "media"
+    },
+    {
+        "phrase": "kya baj raha hai",
+        "commandId": "WHATS_PLAYING",
+        "language": "hi",
+        "category": "media"
+    },
+    {
+        "phrase": "whats playing",
+        "commandId": "WHATS_PLAYING",
+        "language": "en",
+        "category": "media"
+    },
+    {
+        "phrase": "gaana band karo",
+        "commandId": "MEDIA_STOP",
+        "language": "hi",
+        "category": "media"
+    },
+    {
+        "phrase": "stop music",
+        "commandId": "MEDIA_STOP",
+        "language": "en",
+        "category": "media"
+    },
+    {
+        "phrase": "call answer karo",
+        "commandId": "ANSWER_CALL",
+        "language": "hinglish",
+        "category": "call"
+    },
+    {
+        "phrase": "answer the call",
+        "commandId": "ANSWER_CALL",
+        "language": "en",
+        "category": "call"
+    },
+    {
+        "phrase": "call uthao",
+        "commandId": "ANSWER_CALL",
+        "language": "hi",
+        "category": "call"
+    },
+    {
+        "phrase": "pick up",
+        "commandId": "ANSWER_CALL",
+        "language": "en",
+        "category": "call"
+    },
+    {
+        "phrase": "call kato",
+        "commandId": "END_CALL",
+        "language": "hinglish",
+        "category": "call"
+    },
+    {
+        "phrase": "call end karo",
+        "commandId": "END_CALL",
+        "language": "hinglish",
+        "category": "call"
+    },
+    {
+        "phrase": "end the call",
+        "commandId": "END_CALL",
+        "language": "en",
+        "category": "call"
+    },
+    {
+        "phrase": "hang up",
+        "commandId": "END_CALL",
+        "language": "en",
+        "category": "call"
+    },
+    {
+        "phrase": "call reject karo",
+        "commandId": "REJECT_CALL",
+        "language": "hinglish",
+        "category": "call"
+    },
+    {
+        "phrase": "reject the call",
+        "commandId": "REJECT_CALL",
+        "language": "en",
+        "category": "call"
+    },
+    {
+        "phrase": "call mat uthao",
+        "commandId": "REJECT_CALL",
+        "language": "hi",
+        "category": "call"
+    },
+    {
+        "phrase": "speaker on karo",
+        "commandId": "SPEAKER_ON",
+        "language": "hinglish",
+        "category": "call"
+    },
+    {
+        "phrase": "turn on speaker",
+        "commandId": "SPEAKER_ON",
+        "language": "en",
+        "category": "call"
+    },
+    {
+        "phrase": "speaker laga do",
+        "commandId": "SPEAKER_ON",
+        "language": "hi",
+        "category": "call"
+    },
+    {
+        "phrase": "speaker off karo",
+        "commandId": "SPEAKER_OFF",
+        "language": "hinglish",
+        "category": "call"
+    },
+    {
+        "phrase": "turn off speaker",
+        "commandId": "SPEAKER_OFF",
+        "language": "en",
+        "category": "call"
+    },
+    {
+        "phrase": "call mute karo",
+        "commandId": "MUTE_CALL",
+        "language": "hinglish",
+        "category": "call"
+    },
+    {
+        "phrase": "mute the call",
+        "commandId": "MUTE_CALL",
+        "language": "en",
+        "category": "call"
+    },
+    {
+        "phrase": "call unmute karo",
+        "commandId": "UNMUTE_CALL",
+        "language": "hinglish",
+        "category": "call"
+    },
+    {
+        "phrase": "unmute the call",
+        "commandId": "UNMUTE_CALL",
+        "language": "en",
+        "category": "call"
+    },
+    {
+        "phrase": "fir se call karo",
+        "commandId": "REDIAL",
+        "language": "hi",
+        "category": "call"
+    },
+    {
+        "phrase": "redial karo",
+        "commandId": "REDIAL",
+        "language": "hinglish",
+        "category": "call"
+    },
+    {
+        "phrase": "redial",
+        "commandId": "REDIAL",
+        "language": "en",
+        "category": "call"
+    },
+    {
+        "phrase": "last message padho",
+        "commandId": "READ_SMS",
+        "language": "hinglish",
+        "category": "sms"
+    },
+    {
+        "phrase": "read messages",
+        "commandId": "READ_SMS",
+        "language": "en",
+        "category": "sms"
+    },
+    {
+        "phrase": "message padho",
+        "commandId": "READ_SMS",
+        "language": "hinglish",
+        "category": "sms"
+    },
+    {
+        "phrase": "koi message aaya hai",
+        "commandId": "READ_SMS",
+        "language": "hi",
+        "category": "sms"
+    },
+    {
+        "phrase": "apps ki list dikhao",
+        "commandId": "LIST_APPS",
+        "language": "hinglish",
+        "category": "app"
+    },
+    {
+        "phrase": "list apps",
+        "commandId": "LIST_APPS",
+        "language": "en",
+        "category": "app"
+    },
+    {
+        "phrase": "notification clear karo",
+        "commandId": "CLEAR_NOTIFICATIONS",
+        "language": "hinglish",
+        "category": "navigation"
+    },
+    {
+        "phrase": "clear all notifications",
+        "commandId": "CLEAR_NOTIFICATIONS",
+        "language": "en",
+        "category": "navigation"
+    },
+    {
+        "phrase": "left swipe karo",
+        "commandId": "SWIPE_LEFT",
+        "language": "hinglish",
+        "category": "navigation"
+    },
+    {
+        "phrase": "swipe left",
+        "commandId": "SWIPE_LEFT",
+        "language": "en",
+        "category": "navigation"
+    },
+    {
+        "phrase": "right swipe karo",
+        "commandId": "SWIPE_RIGHT",
+        "language": "hinglish",
+        "category": "navigation"
+    },
+    {
+        "phrase": "swipe right",
+        "commandId": "SWIPE_RIGHT",
+        "language": "en",
+        "category": "navigation"
+    },
+    {
+        "phrase": "ekdum upar jao",
+        "commandId": "SCROLL_TO_TOP",
+        "language": "hinglish",
+        "category": "navigation"
+    },
+    {
+        "phrase": "scroll to top",
+        "commandId": "SCROLL_TO_TOP",
+        "language": "en",
+        "category": "navigation"
+    },
+    {
+        "phrase": "ekdum neeche jao",
+        "commandId": "SCROLL_TO_BOTTOM",
+        "language": "hinglish",
+        "category": "navigation"
+    },
+    {
+        "phrase": "scroll to bottom",
+        "commandId": "SCROLL_TO_BOTTOM",
+        "language": "en",
+        "category": "navigation"
+    },
+    {
+        "phrase": "quick settings kholo",
+        "commandId": "OPEN_QUICK_SETTINGS",
+        "language": "hinglish",
+        "category": "navigation"
+    },
+    {
+        "phrase": "open quick settings",
+        "commandId": "OPEN_QUICK_SETTINGS",
+        "language": "en",
+        "category": "navigation"
+    },
+    {
+        "phrase": "settings kholo",
+        "commandId": "OPEN_SETTINGS",
+        "language": "hinglish",
+        "category": "navigation"
+    },
+    {
+        "phrase": "open settings",
+        "commandId": "OPEN_SETTINGS",
+        "language": "en",
+        "category": "navigation"
+    },
+    {
+        "phrase": "text clear karo",
+        "commandId": "CLEAR_TEXT",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "clear text",
+        "commandId": "CLEAR_TEXT",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "next field",
+        "commandId": "FOCUS_NEXT",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "agla field",
+        "commandId": "FOCUS_NEXT",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "previous field",
+        "commandId": "FOCUS_PREVIOUS",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "pichla field",
+        "commandId": "FOCUS_PREVIOUS",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "alarm cancel karo",
+        "commandId": "CANCEL_ALARM",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "cancel alarm",
+        "commandId": "CANCEL_ALARM",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "alarm hatao",
+        "commandId": "CANCEL_ALARM",
+        "language": "hi",
+        "category": "utility"
+    },
+    {
+        "phrase": "notes padho",
+        "commandId": "READ_NOTES",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "read notes",
+        "commandId": "READ_NOTES",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "mere notes batao",
+        "commandId": "READ_NOTES",
+        "language": "hi",
+        "category": "utility"
+    },
+    {
+        "phrase": "stopwatch start karo",
+        "commandId": "STOPWATCH_START",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "start stopwatch",
+        "commandId": "STOPWATCH_START",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "stopwatch shuru karo",
+        "commandId": "STOPWATCH_START",
+        "language": "hi",
+        "category": "utility"
+    },
+    {
+        "phrase": "stopwatch stop karo",
+        "commandId": "STOPWATCH_STOP",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "stop stopwatch",
+        "commandId": "STOPWATCH_STOP",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "stopwatch roko",
+        "commandId": "STOPWATCH_STOP",
+        "language": "hi",
+        "category": "utility"
+    },
+    {
+        "phrase": "stopwatch reset karo",
+        "commandId": "STOPWATCH_RESET",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "reset stopwatch",
+        "commandId": "STOPWATCH_RESET",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "phone unlock karo",
+        "commandId": "UNLOCK_PHONE",
+        "language": "hinglish",
+        "category": "security"
+    },
+    {
+        "phrase": "unlock phone",
+        "commandId": "UNLOCK_PHONE",
+        "language": "en",
+        "category": "security"
+    },
+    {
+        "phrase": "phone kholo",
+        "commandId": "UNLOCK_PHONE",
+        "language": "hi",
+        "category": "security"
+    },
+    {
+        "phrase": "emergency call karo",
+        "commandId": "EMERGENCY_CALL",
+        "language": "hinglish",
+        "category": "security"
+    },
+    {
+        "phrase": "emergency",
+        "commandId": "EMERGENCY_CALL",
+        "language": "en",
+        "category": "security"
+    },
+    {
+        "phrase": "madad karo",
+        "commandId": "HELP",
+        "language": "hi",
+        "category": "meta"
+    },
+    {
+        "phrase": "help",
+        "commandId": "HELP",
+        "language": "en",
+        "category": "meta"
+    },
+    {
+        "phrase": "kya kya kar sakte ho",
+        "commandId": "HELP",
+        "language": "hi",
+        "category": "meta"
+    },
+    {
+        "phrase": "ruko",
+        "commandId": "STOP_CANCEL",
+        "language": "hi",
+        "category": "meta"
+    },
+    {
+        "phrase": "bas",
+        "commandId": "STOP_CANCEL",
+        "language": "hi",
+        "category": "meta"
+    },
+    {
+        "phrase": "stop",
+        "commandId": "STOP_CANCEL",
+        "language": "en",
+        "category": "meta"
+    },
+    {
+        "phrase": "cancel",
+        "commandId": "STOP_CANCEL",
+        "language": "en",
+        "category": "meta"
+    },
+    {
+        "phrase": "band karo",
+        "commandId": "STOP_CANCEL",
+        "language": "hi",
+        "category": "meta"
+    },
+    {
+        "phrase": "chup",
+        "commandId": "STOP_CANCEL",
+        "language": "hi",
+        "category": "meta"
+    },
+    {
+        "phrase": "dubara bolo",
+        "commandId": "REPEAT_LAST",
+        "language": "hi",
+        "category": "meta"
+    },
+    {
+        "phrase": "repeat",
+        "commandId": "REPEAT_LAST",
+        "language": "en",
+        "category": "meta"
+    },
+    {
+        "phrase": "fir se bolo",
+        "commandId": "REPEAT_LAST",
+        "language": "hi",
+        "category": "meta"
+    },
+    {
+        "phrase": "dheere bolo",
+        "commandId": "SPEAK_SLOWER",
+        "language": "hi",
+        "category": "meta"
+    },
+    {
+        "phrase": "speak slower",
+        "commandId": "SPEAK_SLOWER",
+        "language": "en",
+        "category": "meta"
+    },
+    {
+        "phrase": "tez bolo",
+        "commandId": "SPEAK_FASTER",
+        "language": "hi",
+        "category": "meta"
+    },
+    {
+        "phrase": "speak faster",
+        "commandId": "SPEAK_FASTER",
+        "language": "en",
+        "category": "meta"
+    },
+    {
+        "phrase": "neo so ja",
+        "commandId": "STOP_CANCEL",
+        "language": "hi",
+        "category": "meta"
+    },
+    {
+        "phrase": "go to sleep",
+        "commandId": "STOP_CANCEL",
+        "language": "en",
+        "category": "meta"
+    },
+    {
+        "phrase": "main kahan hoon",
+        "commandId": "WHERE_AM_I",
+        "language": "hi",
+        "category": "navigation"
+    },
+    {
+        "phrase": "where am i",
+        "commandId": "WHERE_AM_I",
+        "language": "en",
+        "category": "navigation"
+    },
+    {
+        "phrase": "meri location batao",
+        "commandId": "WHERE_AM_I",
+        "language": "hinglish",
+        "category": "navigation"
+    },
+    {
+        "phrase": "call karo",
+        "commandId": "CALL_CONTACT",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "phone karo",
+        "commandId": "CALL_CONTACT",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "call kar",
+        "commandId": "CALL_CONTACT",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "ko call lagao",
+        "commandId": "CALL_CONTACT",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "ko phone lagao",
+        "commandId": "CALL_CONTACT",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "make a call",
+        "commandId": "CALL_CONTACT",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "call someone",
+        "commandId": "CALL_CONTACT",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "phone lagao",
+        "commandId": "CALL_CONTACT",
+        "language": "hi",
+        "category": "telephony"
+    },
+    {
+        "phrase": "baat karo",
+        "commandId": "CALL_CONTACT",
+        "language": "hi",
+        "category": "telephony"
+    },
+    {
+        "phrase": "se baat karo",
+        "commandId": "CALL_CONTACT",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "dial number",
+        "commandId": "DIAL_NUMBER",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "number dial karo",
+        "commandId": "DIAL_NUMBER",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "number lagao",
+        "commandId": "DIAL_NUMBER",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "ye number dial kar",
+        "commandId": "DIAL_NUMBER",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "dial this number",
+        "commandId": "DIAL_NUMBER",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "call pick karo",
+        "commandId": "ANSWER_CALL",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "call uthao",
+        "commandId": "ANSWER_CALL",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "answer the call",
+        "commandId": "ANSWER_CALL",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "pick up",
+        "commandId": "ANSWER_CALL",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "phone uthao",
+        "commandId": "ANSWER_CALL",
+        "language": "hi",
+        "category": "telephony"
+    },
+    {
+        "phrase": "haan uthao",
+        "commandId": "ANSWER_CALL",
+        "language": "hi",
+        "category": "telephony"
+    },
+    {
+        "phrase": "accept call",
+        "commandId": "ANSWER_CALL",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "call end karo",
+        "commandId": "END_CALL",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "call kaat do",
+        "commandId": "END_CALL",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "phone rakh do",
+        "commandId": "END_CALL",
+        "language": "hi",
+        "category": "telephony"
+    },
+    {
+        "phrase": "hang up",
+        "commandId": "END_CALL",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "end the call",
+        "commandId": "END_CALL",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "disconnect",
+        "commandId": "END_CALL",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "call kaat",
+        "commandId": "END_CALL",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "call reject karo",
+        "commandId": "REJECT_CALL",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "call mat uthao",
+        "commandId": "REJECT_CALL",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "reject the call",
+        "commandId": "REJECT_CALL",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "decline call",
+        "commandId": "REJECT_CALL",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "nahi uthana",
+        "commandId": "REJECT_CALL",
+        "language": "hi",
+        "category": "telephony"
+    },
+    {
+        "phrase": "call decline karo",
+        "commandId": "REJECT_CALL",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "speaker on karo",
+        "commandId": "SPEAKER_ON",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "speaker chalu karo",
+        "commandId": "SPEAKER_ON",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "turn on speaker",
+        "commandId": "SPEAKER_ON",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "speakerphone on",
+        "commandId": "SPEAKER_ON",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "speaker laga do",
+        "commandId": "SPEAKER_ON",
+        "language": "hi",
+        "category": "telephony"
+    },
+    {
+        "phrase": "loud speaker",
+        "commandId": "SPEAKER_ON",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "speaker off karo",
+        "commandId": "SPEAKER_OFF",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "speaker band karo",
+        "commandId": "SPEAKER_OFF",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "turn off speaker",
+        "commandId": "SPEAKER_OFF",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "speakerphone off",
+        "commandId": "SPEAKER_OFF",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "speaker hatao",
+        "commandId": "SPEAKER_OFF",
+        "language": "hi",
+        "category": "telephony"
+    },
+    {
+        "phrase": "mic mute karo",
+        "commandId": "MUTE_MIC",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "mute karo",
+        "commandId": "MUTE_MIC",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "mute the call",
+        "commandId": "MUTE_MIC",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "microphone band karo",
+        "commandId": "MUTE_MIC",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "mic off karo",
+        "commandId": "MUTE_MIC",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "unmute karo",
+        "commandId": "UNMUTE_MIC",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "mic chalu karo",
+        "commandId": "UNMUTE_MIC",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "unmute the call",
+        "commandId": "UNMUTE_MIC",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "microphone on karo",
+        "commandId": "UNMUTE_MIC",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "dubara call karo",
+        "commandId": "REDIAL",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "redial",
+        "commandId": "REDIAL",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "fir se call lagao",
+        "commandId": "REDIAL",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "last number pe call",
+        "commandId": "REDIAL",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "call again",
+        "commandId": "REDIAL",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "wapas call karo",
+        "commandId": "REDIAL",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "SMS bhej",
+        "commandId": "SEND_SMS",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "message bhej",
+        "commandId": "SEND_SMS",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "send a message",
+        "commandId": "SEND_SMS",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "send SMS",
+        "commandId": "SEND_SMS",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "text bhej",
+        "commandId": "SEND_SMS",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "SMS kar",
+        "commandId": "SEND_SMS",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "ko message bhejo",
+        "commandId": "SEND_SMS",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "send text",
+        "commandId": "SEND_SMS",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "SMS padho",
+        "commandId": "READ_SMS",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "message padho",
+        "commandId": "READ_SMS",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "read messages",
+        "commandId": "READ_SMS",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "read SMS",
+        "commandId": "READ_SMS",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "inbox dikhao",
+        "commandId": "READ_SMS",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "naye message dikhao",
+        "commandId": "READ_SMS",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "kiska message aaya",
+        "commandId": "READ_SMS",
+        "language": "hi",
+        "category": "telephony"
+    },
+    {
+        "phrase": "check messages",
+        "commandId": "READ_SMS",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "OTP padho",
+        "commandId": "READ_SMS",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "OTP batao",
+        "commandId": "READ_SMS",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "read OTP",
+        "commandId": "READ_SMS",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "screen padho",
+        "commandId": "READ_SCREEN",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "screen kya hai",
+        "commandId": "READ_SCREEN",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "read screen",
+        "commandId": "READ_SCREEN",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "screen par kya hai",
+        "commandId": "READ_SCREEN",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "what's on screen",
+        "commandId": "READ_SCREEN",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "kya dikh raha hai",
+        "commandId": "READ_SCREEN",
+        "language": "hi",
+        "category": "screen"
+    },
+    {
+        "phrase": "screen batao",
+        "commandId": "READ_SCREEN",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "kya likha hai",
+        "commandId": "READ_SCREEN",
+        "language": "hi",
+        "category": "screen"
+    },
+    {
+        "phrase": "aur batao",
+        "commandId": "READ_MORE",
+        "language": "hi",
+        "category": "screen"
+    },
+    {
+        "phrase": "tell me more",
+        "commandId": "READ_MORE",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "aur padho",
+        "commandId": "READ_MORE",
+        "language": "hi",
+        "category": "screen"
+    },
+    {
+        "phrase": "aur dikhao",
+        "commandId": "READ_MORE",
+        "language": "hi",
+        "category": "screen"
+    },
+    {
+        "phrase": "buttons dikhao",
+        "commandId": "LIST_CLICKABLES",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "list clickables",
+        "commandId": "LIST_CLICKABLES",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "kya kya click ho sakta hai",
+        "commandId": "LIST_CLICKABLES",
+        "language": "hi",
+        "category": "screen"
+    },
+    {
+        "phrase": "show buttons",
+        "commandId": "LIST_CLICKABLES",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "buttons kahan hai",
+        "commandId": "LIST_CLICKABLES",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "clickable elements",
+        "commandId": "LIST_CLICKABLES",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "number daba do",
+        "commandId": "CLICK_ITEM",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "click item",
+        "commandId": "CLICK_ITEM",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "wala dabao",
+        "commandId": "CLICK_ITEM",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "press item",
+        "commandId": "CLICK_ITEM",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "button dabao",
+        "commandId": "CLICK_ITEM",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "tap karo",
+        "commandId": "TAP_TEXT",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "tap on",
+        "commandId": "TAP_TEXT",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "click on",
+        "commandId": "TAP_TEXT",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "dabao",
+        "commandId": "TAP_TEXT",
+        "language": "hi",
+        "category": "screen"
+    },
+    {
+        "phrase": "press karo",
+        "commandId": "TAP_TEXT",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "yahan dabao",
+        "commandId": "TAP_TEXT",
+        "language": "hi",
+        "category": "screen"
+    },
+    {
+        "phrase": "long press karo",
+        "commandId": "LONG_PRESS",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "long press",
+        "commandId": "LONG_PRESS",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "daba ke rakho",
+        "commandId": "LONG_PRESS",
+        "language": "hi",
+        "category": "screen"
+    },
+    {
+        "phrase": "hold karo",
+        "commandId": "LONG_PRESS",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "press and hold",
+        "commandId": "LONG_PRESS",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "type karo",
+        "commandId": "TYPE_TEXT",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "likh do",
+        "commandId": "TYPE_TEXT",
+        "language": "hi",
+        "category": "screen"
+    },
+    {
+        "phrase": "type this",
+        "commandId": "TYPE_TEXT",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "likho",
+        "commandId": "TYPE_TEXT",
+        "language": "hi",
+        "category": "screen"
+    },
+    {
+        "phrase": "ye likho",
+        "commandId": "TYPE_TEXT",
+        "language": "hi",
+        "category": "screen"
+    },
+    {
+        "phrase": "text type karo",
+        "commandId": "TYPE_TEXT",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "enter text",
+        "commandId": "TYPE_TEXT",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "text hatao",
+        "commandId": "CLEAR_TEXT",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "sab mita do",
+        "commandId": "CLEAR_TEXT",
+        "language": "hi",
+        "category": "screen"
+    },
+    {
+        "phrase": "clear text",
+        "commandId": "CLEAR_TEXT",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "delete text",
+        "commandId": "CLEAR_TEXT",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "text clear karo",
+        "commandId": "CLEAR_TEXT",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "erase text",
+        "commandId": "CLEAR_TEXT",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "agla field",
+        "commandId": "FOCUS_NEXT",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "next field",
+        "commandId": "FOCUS_NEXT",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "aage jao",
+        "commandId": "FOCUS_NEXT",
+        "language": "hi",
+        "category": "screen"
+    },
+    {
+        "phrase": "focus next",
+        "commandId": "FOCUS_NEXT",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "tab",
+        "commandId": "FOCUS_NEXT",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "pichla field",
+        "commandId": "FOCUS_PREVIOUS",
+        "language": "hinglish",
+        "category": "screen"
+    },
+    {
+        "phrase": "previous field",
+        "commandId": "FOCUS_PREVIOUS",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "peeche jao",
+        "commandId": "FOCUS_PREVIOUS",
+        "language": "hi",
+        "category": "screen"
+    },
+    {
+        "phrase": "focus previous",
+        "commandId": "FOCUS_PREVIOUS",
+        "language": "en",
+        "category": "screen"
+    },
+    {
+        "phrase": "phone unlock karo",
+        "commandId": "UNLOCK_PHONE",
+        "language": "hinglish",
+        "category": "security"
+    },
+    {
+        "phrase": "unlock phone",
+        "commandId": "UNLOCK_PHONE",
+        "language": "en",
+        "category": "security"
+    },
+    {
+        "phrase": "phone kholo",
+        "commandId": "UNLOCK_PHONE",
+        "language": "hi",
+        "category": "security"
+    },
+    {
+        "phrase": "screen unlock karo",
+        "commandId": "UNLOCK_PHONE",
+        "language": "hinglish",
+        "category": "security"
+    },
+    {
+        "phrase": "phone lock karo",
+        "commandId": "LOCK_PHONE",
+        "language": "hinglish",
+        "category": "security"
+    },
+    {
+        "phrase": "lock phone",
+        "commandId": "LOCK_PHONE",
+        "language": "en",
+        "category": "security"
+    },
+    {
+        "phrase": "screen lock karo",
+        "commandId": "LOCK_PHONE",
+        "language": "hinglish",
+        "category": "security"
+    },
+    {
+        "phrase": "lock the screen",
+        "commandId": "LOCK_PHONE",
+        "language": "en",
+        "category": "security"
+    },
+    {
+        "phrase": "phone band karo",
+        "commandId": "LOCK_PHONE",
+        "language": "hi",
+        "category": "security"
+    },
+    {
+        "phrase": "PIN badlo",
+        "commandId": "CHANGE_PIN",
+        "language": "hinglish",
+        "category": "security"
+    },
+    {
+        "phrase": "change PIN",
+        "commandId": "CHANGE_PIN",
+        "language": "en",
+        "category": "security"
+    },
+    {
+        "phrase": "security code badlo",
+        "commandId": "CHANGE_PIN",
+        "language": "hinglish",
+        "category": "security"
+    },
+    {
+        "phrase": "PIN change karo",
+        "commandId": "CHANGE_PIN",
+        "language": "hinglish",
+        "category": "security"
+    },
+    {
+        "phrase": "naya PIN set karo",
+        "commandId": "CHANGE_PIN",
+        "language": "hinglish",
+        "category": "security"
+    },
+    {
+        "phrase": "change security code",
+        "commandId": "CHANGE_PIN",
+        "language": "en",
+        "category": "security"
+    },
+    {
+        "phrase": "app lock karo",
+        "commandId": "LOCK_APP",
+        "language": "hinglish",
+        "category": "security"
+    },
+    {
+        "phrase": "lock this app",
+        "commandId": "LOCK_APP",
+        "language": "en",
+        "category": "security"
+    },
+    {
+        "phrase": "ye app lock kar",
+        "commandId": "LOCK_APP",
+        "language": "hinglish",
+        "category": "security"
+    },
+    {
+        "phrase": "app ko lock karo",
+        "commandId": "LOCK_APP",
+        "language": "hinglish",
+        "category": "security"
+    },
+    {
+        "phrase": "emergency call karo",
+        "commandId": "EMERGENCY_CALL",
+        "language": "hinglish",
+        "category": "security"
+    },
+    {
+        "phrase": "emergency call",
+        "commandId": "EMERGENCY_CALL",
+        "language": "en",
+        "category": "security"
+    },
+    {
+        "phrase": "ambulance bulao",
+        "commandId": "EMERGENCY_CALL",
+        "language": "hi",
+        "category": "security"
+    },
+    {
+        "phrase": "police bulao",
+        "commandId": "EMERGENCY_CALL",
+        "language": "hi",
+        "category": "security"
+    },
+    {
+        "phrase": "emergency",
+        "commandId": "EMERGENCY_CALL",
+        "language": "en",
+        "category": "security"
+    },
+    {
+        "phrase": "madad chahiye",
+        "commandId": "EMERGENCY_CALL",
+        "language": "hi",
+        "category": "security"
+    },
+    {
+        "phrase": "help me",
+        "commandId": "EMERGENCY_CALL",
+        "language": "en",
+        "category": "security"
+    },
+    {
+        "phrase": "whatsapp message bhej",
+        "commandId": "SEND_WHATSAPP",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "send whatsapp message",
+        "commandId": "SEND_WHATSAPP",
+        "language": "en",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "whatsapp par bhej",
+        "commandId": "SEND_WHATSAPP",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "whatsapp karo",
+        "commandId": "SEND_WHATSAPP",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "ko whatsapp karo",
+        "commandId": "SEND_WHATSAPP",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "whatsapp pe message karo",
+        "commandId": "SEND_WHATSAPP",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "youtube pe video chalao",
+        "commandId": "PLAY_YOUTUBE",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "play youtube video",
+        "commandId": "PLAY_YOUTUBE",
+        "language": "en",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "youtube par search karo",
+        "commandId": "PLAY_YOUTUBE",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "youtube video dekho",
+        "commandId": "PLAY_YOUTUBE",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "youtube chalao",
+        "commandId": "PLAY_YOUTUBE",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "gaana lagao youtube pe",
+        "commandId": "PLAY_YOUTUBE",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "last chat padho",
+        "commandId": "READ_LAST_CHAT",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "read last chat",
+        "commandId": "READ_LAST_CHAT",
+        "language": "en",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "pichli chat dikhao",
+        "commandId": "READ_LAST_CHAT",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "aakhri message padho",
+        "commandId": "READ_LAST_CHAT",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "kya message aaya",
+        "commandId": "READ_LAST_CHAT",
+        "language": "hi",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "unread messages",
+        "commandId": "READ_LAST_CHAT",
+        "language": "en",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "like karo",
+        "commandId": "LIKE_POST",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "like this post",
+        "commandId": "LIKE_POST",
+        "language": "en",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "post like karo",
+        "commandId": "LIKE_POST",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "dil lagao",
+        "commandId": "LIKE_POST",
+        "language": "hi",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "like daba do",
+        "commandId": "LIKE_POST",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "share karo",
+        "commandId": "SHARE_CONTENT",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "share this",
+        "commandId": "SHARE_CONTENT",
+        "language": "en",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "ye share karo",
+        "commandId": "SHARE_CONTENT",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "share with",
+        "commandId": "SHARE_CONTENT",
+        "language": "en",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "ko bhejo",
+        "commandId": "SHARE_CONTENT",
+        "language": "hi",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "forward karo",
+        "commandId": "SHARE_CONTENT",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "payment karo",
+        "commandId": "SEND_UPI_PAYMENT",
+        "language": "hinglish",
+        "category": "upi"
+    },
+    {
+        "phrase": "paise bhejo",
+        "commandId": "SEND_UPI_PAYMENT",
+        "language": "hi",
+        "category": "upi"
+    },
+    {
+        "phrase": "send money",
+        "commandId": "SEND_UPI_PAYMENT",
+        "language": "en",
+        "category": "upi"
+    },
+    {
+        "phrase": "UPI payment karo",
+        "commandId": "SEND_UPI_PAYMENT",
+        "language": "hinglish",
+        "category": "upi"
+    },
+    {
+        "phrase": "rupaye bhejo",
+        "commandId": "SEND_UPI_PAYMENT",
+        "language": "hi",
+        "category": "upi"
+    },
+    {
+        "phrase": "pay karo",
+        "commandId": "SEND_UPI_PAYMENT",
+        "language": "hinglish",
+        "category": "upi"
+    },
+    {
+        "phrase": "PhonePe se bhejo",
+        "commandId": "SEND_UPI_PAYMENT",
+        "language": "hinglish",
+        "category": "upi"
+    },
+    {
+        "phrase": "GPay se bhejo",
+        "commandId": "SEND_UPI_PAYMENT",
+        "language": "hinglish",
+        "category": "upi"
+    },
+    {
+        "phrase": "paytm se payment",
+        "commandId": "SEND_UPI_PAYMENT",
+        "language": "hinglish",
+        "category": "upi"
+    },
+    {
+        "phrase": "kya notification aaya",
+        "commandId": "READ_NOTIFICATIONS",
+        "language": "hinglish",
+        "category": "notification"
+    },
+    {
+        "phrase": "notification padho",
+        "commandId": "READ_NOTIFICATIONS",
+        "language": "hinglish",
+        "category": "notification"
+    },
+    {
+        "phrase": "read notifications",
+        "commandId": "READ_NOTIFICATIONS",
+        "language": "en",
+        "category": "notification"
+    },
+    {
+        "phrase": "what notifications",
+        "commandId": "READ_NOTIFICATIONS",
+        "language": "en",
+        "category": "notification"
+    },
+    {
+        "phrase": "notification batao",
+        "commandId": "READ_NOTIFICATIONS",
+        "language": "hinglish",
+        "category": "notification"
+    },
+    {
+        "phrase": "kya aaya hai",
+        "commandId": "READ_NOTIFICATIONS",
+        "language": "hi",
+        "category": "notification"
+    },
+    {
+        "phrase": "check notifications",
+        "commandId": "READ_NOTIFICATIONS",
+        "language": "en",
+        "category": "notification"
+    },
+    {
+        "phrase": "notification dikhao",
+        "commandId": "READ_NOTIFICATIONS",
+        "language": "hinglish",
+        "category": "notification"
+    },
+    {
+        "phrase": "settings kholo",
+        "commandId": "OPEN_SETTINGS",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "open settings",
+        "commandId": "OPEN_SETTINGS",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "setting mein jao",
+        "commandId": "OPEN_SETTINGS",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "phone settings",
+        "commandId": "OPEN_SETTINGS",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "dheere bolo",
+        "commandId": "SPEAK_SLOWER",
+        "language": "hi",
+        "category": "meta"
+    },
+    {
+        "phrase": "speak slower",
+        "commandId": "SPEAK_SLOWER",
+        "language": "en",
+        "category": "meta"
+    },
+    {
+        "phrase": "aaram se bolo",
+        "commandId": "SPEAK_SLOWER",
+        "language": "hi",
+        "category": "meta"
+    },
+    {
+        "phrase": "slow down",
+        "commandId": "SPEAK_SLOWER",
+        "language": "en",
+        "category": "meta"
+    },
+    {
+        "phrase": "speed kam karo",
+        "commandId": "SPEAK_SLOWER",
+        "language": "hinglish",
+        "category": "meta"
+    },
+    {
+        "phrase": "tez bolo",
+        "commandId": "SPEAK_FASTER",
+        "language": "hi",
+        "category": "meta"
+    },
+    {
+        "phrase": "speak faster",
+        "commandId": "SPEAK_FASTER",
+        "language": "en",
+        "category": "meta"
+    },
+    {
+        "phrase": "jaldi bolo",
+        "commandId": "SPEAK_FASTER",
+        "language": "hi",
+        "category": "meta"
+    },
+    {
+        "phrase": "speed up",
+        "commandId": "SPEAK_FASTER",
+        "language": "en",
+        "category": "meta"
+    },
+    {
+        "phrase": "speed badha do",
+        "commandId": "SPEAK_FASTER",
+        "language": "hinglish",
+        "category": "meta"
+    },
+    {
+        "phrase": "dubara bol",
+        "commandId": "REPEAT",
+        "language": "hi",
+        "category": "meta"
+    },
+    {
+        "phrase": "repeat that",
+        "commandId": "REPEAT",
+        "language": "en",
+        "category": "meta"
+    },
+    {
+        "phrase": "fir se bol",
+        "commandId": "REPEAT",
+        "language": "hi",
+        "category": "meta"
+    },
+    {
+        "phrase": "say again",
+        "commandId": "REPEAT",
+        "language": "en",
+        "category": "meta"
+    },
+    {
+        "phrase": "kya bola",
+        "commandId": "REPEAT",
+        "language": "hi",
+        "category": "meta"
+    },
+    {
+        "phrase": "ek baar aur bol",
+        "commandId": "REPEAT",
+        "language": "hi",
+        "category": "meta"
+    },
+    {
+        "phrase": "repeat karo",
+        "commandId": "REPEAT",
+        "language": "hinglish",
+        "category": "meta"
+    },
+    {
+        "phrase": "search Google",
+        "commandId": "SEARCH_GOOGLE",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "google par search karo",
+        "commandId": "SEARCH_GOOGLE",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "google karo",
+        "commandId": "SEARCH_GOOGLE",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "search the web",
+        "commandId": "SEARCH_GOOGLE",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "internet par dhundho",
+        "commandId": "SEARCH_GOOGLE",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "google pe dhundho",
+        "commandId": "SEARCH_GOOGLE",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "youtube search karo",
+        "commandId": "SEARCH_YOUTUBE",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "search youtube",
+        "commandId": "SEARCH_YOUTUBE",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "youtube par dhundho",
+        "commandId": "SEARCH_YOUTUBE",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "youtube pe search",
+        "commandId": "SEARCH_YOUTUBE",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "note likho",
+        "commandId": "TAKE_NOTE",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "take a note",
+        "commandId": "TAKE_NOTE",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "note bana do",
+        "commandId": "TAKE_NOTE",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "yaad rakh",
+        "commandId": "TAKE_NOTE",
+        "language": "hi",
+        "category": "utility"
+    },
+    {
+        "phrase": "save note",
+        "commandId": "TAKE_NOTE",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "likh ke rakho",
+        "commandId": "TAKE_NOTE",
+        "language": "hi",
+        "category": "utility"
+    },
+    {
+        "phrase": "notes padho",
+        "commandId": "READ_NOTES",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "read notes",
+        "commandId": "READ_NOTES",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "mere notes dikhao",
+        "commandId": "READ_NOTES",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "kya likha tha",
+        "commandId": "READ_NOTES",
+        "language": "hi",
+        "category": "utility"
+    },
+    {
+        "phrase": "show notes",
+        "commandId": "READ_NOTES",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "photo khicho",
+        "commandId": "TAKE_PHOTO",
+        "language": "hi",
+        "category": "utility"
+    },
+    {
+        "phrase": "take a photo",
+        "commandId": "TAKE_PHOTO",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "camera se photo",
+        "commandId": "TAKE_PHOTO",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "picture lo",
+        "commandId": "TAKE_PHOTO",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "snap lo",
+        "commandId": "TAKE_PHOTO",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "photo le lo",
+        "commandId": "TAKE_PHOTO",
+        "language": "hi",
+        "category": "utility"
+    },
+    {
+        "phrase": "capture photo",
+        "commandId": "TAKE_PHOTO",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "selfie lo",
+        "commandId": "TAKE_SELFIE",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "take selfie",
+        "commandId": "TAKE_SELFIE",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "front camera se photo",
+        "commandId": "TAKE_SELFIE",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "selfie khicho",
+        "commandId": "TAKE_SELFIE",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "meri photo lo",
+        "commandId": "TAKE_SELFIE",
+        "language": "hi",
+        "category": "utility"
+    },
+    {
+        "phrase": "video record karo",
+        "commandId": "START_VIDEO",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "record video",
+        "commandId": "START_VIDEO",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "video shuru karo",
+        "commandId": "START_VIDEO",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "start recording",
+        "commandId": "START_VIDEO",
+        "language": "en",
+        "category": "utility"
+    },
+    {
+        "phrase": "video banana shuru karo",
+        "commandId": "START_VIDEO",
+        "language": "hinglish",
+        "category": "utility"
+    },
+    {
+        "phrase": "call log dikhao",
+        "commandId": "READ_CALL_LOG",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "recent calls",
+        "commandId": "READ_CALL_LOG",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "call history",
+        "commandId": "READ_CALL_LOG",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "kiske call aaye",
+        "commandId": "READ_CALL_LOG",
+        "language": "hi",
+        "category": "telephony"
+    },
+    {
+        "phrase": "call list dikhao",
+        "commandId": "READ_CALL_LOG",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "missed calls",
+        "commandId": "READ_CALL_LOG",
+        "language": "en",
+        "category": "telephony"
+    },
+    {
+        "phrase": "aaj ke calls",
+        "commandId": "READ_CALL_LOG",
+        "language": "hinglish",
+        "category": "telephony"
+    },
+    {
+        "phrase": "reply karo",
+        "commandId": "REPLY_NOTIFICATION",
+        "language": "hinglish",
+        "category": "notification"
+    },
+    {
+        "phrase": "reply to message",
+        "commandId": "REPLY_NOTIFICATION",
+        "language": "en",
+        "category": "notification"
+    },
+    {
+        "phrase": "jawab do",
+        "commandId": "REPLY_NOTIFICATION",
+        "language": "hi",
+        "category": "notification"
+    },
+    {
+        "phrase": "reply bhej",
+        "commandId": "REPLY_NOTIFICATION",
+        "language": "hinglish",
+        "category": "notification"
+    },
+    {
+        "phrase": "message ka reply do",
+        "commandId": "REPLY_NOTIFICATION",
+        "language": "hinglish",
+        "category": "notification"
+    },
+    {
+        "phrase": "send reply",
+        "commandId": "REPLY_NOTIFICATION",
+        "language": "en",
+        "category": "notification"
+    },
+    {
+        "phrase": "kab set karo monitoring",
+        "commandId": "MONITOR_CONTACT",
+        "language": "hinglish",
+        "category": "notification"
+    },
+    {
+        "phrase": "monitor messages from",
+        "commandId": "MONITOR_CONTACT",
+        "language": "en",
+        "category": "notification"
+    },
+    {
+        "phrase": "ka message aaye toh batana",
+        "commandId": "MONITOR_CONTACT",
+        "language": "hinglish",
+        "category": "notification"
+    },
+    {
+        "phrase": "watch for messages",
+        "commandId": "MONITOR_CONTACT",
+        "language": "en",
+        "category": "notification"
+    },
+    {
+        "phrase": "ke message track karo",
+        "commandId": "MONITOR_CONTACT",
+        "language": "hinglish",
+        "category": "notification"
+    },
+    {
+        "phrase": "comment karo",
+        "commandId": "POST_COMMENT",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "post a comment",
+        "commandId": "POST_COMMENT",
+        "language": "en",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "comment likh do",
+        "commandId": "POST_COMMENT",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "comment likhna hai",
+        "commandId": "POST_COMMENT",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "add comment",
+        "commandId": "POST_COMMENT",
+        "language": "en",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "cab book karo",
+        "commandId": "BOOK_RIDE",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "auto bulao",
+        "commandId": "BOOK_RIDE",
+        "language": "hi",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "bike bulao",
+        "commandId": "BOOK_RIDE",
+        "language": "hi",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "rapido book karo",
+        "commandId": "BOOK_RIDE",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "uber bulao",
+        "commandId": "BOOK_RIDE",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "ride book karo",
+        "commandId": "BOOK_RIDE",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "gaadi bulao",
+        "commandId": "BOOK_RIDE",
+        "language": "hi",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "book a ride",
+        "commandId": "BOOK_RIDE",
+        "language": "en",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "khaana order karo",
+        "commandId": "ORDER_FOOD",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "order food",
+        "commandId": "ORDER_FOOD",
+        "language": "en",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "zomato se order karo",
+        "commandId": "ORDER_FOOD",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "swiggy se mangao",
+        "commandId": "ORDER_FOOD",
+        "language": "hinglish",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "khaana mangao",
+        "commandId": "ORDER_FOOD",
+        "language": "hi",
+        "category": "autonomous"
+    },
+    {
+        "phrase": "food delivery",
+        "commandId": "ORDER_FOOD",
+        "language": "en",
+        "category": "autonomous"
+    }
+]

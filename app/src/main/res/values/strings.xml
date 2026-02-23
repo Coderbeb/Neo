@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Neo</string>
+    <string name="tagline">Voice Assistant for Visually Impaired</string>
+
+    <!-- Status -->
+    <string name="status_setup_incomplete">Setup Incomplete</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_listening">Listening…</string>
+    <string name="status_processing">Processing…</string>
+    <string name="status_speaking">Speaking…</string>
+    <string name="status_waiting_response">Waiting for response…</string>
+    <string name="status_error">Error</string>
+    <string name="status_idle">Idle</string>
+
+    <!-- Buttons -->
+    <string name="btn_enable_accessibility">Enable Accessibility Service</string>
+    <string name="btn_grant_permissions">Grant All Permissions</string>
+    <string name="btn_start_voice">Start Voice Control</string>
+    <string name="btn_stop_all">Stop All Services</string>
+    <string name="btn_clear_logs">Clear</string>
+
+    <!-- Status Labels -->
+    <string name="label_not_enabled">Not Enabled</string>
+    <string name="label_enabled">Enabled ✓</string>
+    <string name="label_checking">Checking…</string>
+    <string name="label_granted_format">%d / %d Granted</string>
+    <string name="label_all_granted">All Granted ✓</string>
+    <string name="label_service_running">Service Running</string>
+    <string name="label_service_stopped">Service Stopped</string>
+
+    <!-- Section Headers -->
+    <string name="header_logs">Logs</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Neo Voice Assistant</string>
+    <string name="notification_channel_desc">Keeps Neo active in the background</string>
+    <string name="notification_title">Neo is active</string>
+    <string name="notification_text">Listening for your commands</string>
+    <string name="notification_action_activate">Activate</string>
+    <string name="notification_action_stop">Stop</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_status_indicator">Status indicator</string>
+    <string name="cd_accessibility_button">Enable Accessibility Service. Status: %s</string>
+    <string name="cd_permissions_button">Grant All Permissions. Status: %s</string>
+    <string name="cd_start_button">Start Voice Control</string>
+    <string name="cd_stop_button">Stop All Services</string>
+    <string name="cd_logs">Application logs</string>
+
+    <!-- Permissions Dialog -->
+    <string name="permission_rationale_title">Permissions Required</string>
+    <string name="permission_rationale_message">Neo needs these permissions to control your phone with voice commands. Without them, some features won\'t work.</string>
+</resources>

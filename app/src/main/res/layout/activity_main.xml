@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_dark"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding">
+
+        <!-- ═══════════ Header Section ═══════════ -->
+        <TextView
+            android:id="@+id/tvAppName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textSize="@dimen/text_title"
+            android:textColor="@color/text_primary"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:contentDescription="@string/app_name"
+            android:layout_marginTop="@dimen/section_spacing" />
+
+        <TextView
+            android:id="@+id/tvTagline"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/tagline"
+            android:textSize="@dimen/text_tagline"
+            android:textColor="@color/text_secondary"
+            android:gravity="center"
+            android:layout_marginTop="4dp" />
+
+        <!-- ═══════════ Status Indicator ═══════════ -->
+        <LinearLayout
+            android:id="@+id/statusContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/button_spacing"
+            android:contentDescription="@string/cd_status_indicator">
+
+            <View
+                android:id="@+id/statusCircle"
+                android:layout_width="@dimen/status_circle_size"
+                android:layout_height="@dimen/status_circle_size"
+                android:background="@drawable/circle_yellow" />
+
+            <TextView
+                android:id="@+id/tvStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/status_setup_incomplete"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_status"
+                android:layout_marginStart="@dimen/status_spacing" />
+        </LinearLayout>
+
+        <!-- ═══════════ Action Buttons ═══════════ -->
+
+        <!-- Accessibility Service Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAccessibility"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height_secondary"
+            android:text="@string/btn_enable_accessibility"
+            android:textSize="@dimen/text_button_secondary"
+            android:layout_marginTop="@dimen/section_spacing"
+            android:contentDescription="@string/btn_enable_accessibility"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
+
+        <TextView
+            android:id="@+id/tvAccessibilityStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/label_not_enabled"
+            android:textColor="@color/status_red"
+            android:textSize="@dimen/text_status_label"
+            android:gravity="center"
+            android:layout_marginTop="4dp" />
+
+        <!-- Permissions Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPermissions"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height_secondary"
+            android:text="@string/btn_grant_permissions"
+            android:textSize="@dimen/text_button_secondary"
+            android:layout_marginTop="@dimen/button_spacing"
+            android:contentDescription="@string/btn_grant_permissions"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
+
+        <TextView
+            android:id="@+id/tvPermissionStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/label_checking"
+            android:textColor="@color/status_yellow"
+            android:textSize="@dimen/text_status_label"
+            android:gravity="center"
+            android:layout_marginTop="4dp" />
+
+        <!-- Start Voice Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnStartVoice"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height_primary"
+            android:text="@string/btn_start_voice"
+            android:textSize="@dimen/text_button_primary"
+            android:enabled="false"
+            android:layout_marginTop="@dimen/button_spacing"
+            android:contentDescription="@string/cd_start_button"
+            style="@style/Widget.MaterialComponents.Button" />
+
+        <!-- Stop All Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnStopAll"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height_secondary"
+            android:text="@string/btn_stop_all"
+            android:textSize="@dimen/text_button_secondary"
+            android:enabled="false"
+            android:layout_marginTop="@dimen/button_spacing"
+            android:contentDescription="@string/cd_stop_button"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
+
+        <!-- ═══════════ Command Input (Debug/Test) ═══════════ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="@dimen/section_spacing">
+
+            <EditText
+                android:id="@+id/etCommandInput"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:hint="Type command here..."
+                android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_secondary"
+                android:textSize="14sp"
+                android:background="@color/surface_dark"
+                android:padding="12dp"
+                android:inputType="text"
+                android:imeOptions="actionSend"
+                android:singleLine="true" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSendCommand"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:text="SEND"
+                android:textSize="14sp"
+                android:layout_marginStart="8dp"
+                style="@style/Widget.MaterialComponents.Button" />
+        </LinearLayout>
+
+        <!-- ═══════════ Logs Section ═══════════ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="@dimen/section_spacing">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/header_logs"
+                android:textColor="@color/text_primary"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnClearLogs"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/button_height_small"
+                android:text="@string/btn_clear_logs"
+                android:textSize="@dimen/text_button_small"
+                style="@style/Widget.MaterialComponents.Button.TextButton" />
+        </LinearLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvLogs"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/log_section_height"
+            android:layout_marginTop="@dimen/status_spacing"
+            android:background="@color/surface_dark"
+            android:padding="@dimen/log_item_padding_horizontal"
+            android:clipToPadding="false"
+            android:contentDescription="@string/cd_logs" />
+
+    </LinearLayout>
+</ScrollView>

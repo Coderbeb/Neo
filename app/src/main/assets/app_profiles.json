@@ -1,0 +1,1619 @@
+[
+    {
+        "packageName": "com.whatsapp",
+        "elementName": "search_button",
+        "findBy": "description",
+        "findValue": "Search",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whatsapp",
+        "elementName": "chat_input",
+        "findBy": "class",
+        "findValue": "EditText",
+        "action": "type"
+    },
+    {
+        "packageName": "com.whatsapp",
+        "elementName": "send_button",
+        "findBy": "description",
+        "findValue": "Send",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whatsapp",
+        "elementName": "voice_msg_button",
+        "findBy": "description",
+        "findValue": "Voice Message",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whatsapp",
+        "elementName": "contact_name",
+        "findBy": "id",
+        "findValue": "conversation_contact_name",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whatsapp",
+        "elementName": "message_text",
+        "findBy": "id",
+        "findValue": "message_text",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whatsapp",
+        "elementName": "call_icon",
+        "findBy": "description",
+        "findValue": "Voice call",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whatsapp",
+        "elementName": "video_call_icon",
+        "findBy": "description",
+        "findValue": "Video call",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whatsapp",
+        "elementName": "attach_button",
+        "findBy": "description",
+        "findValue": "Attach",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whatsapp",
+        "elementName": "back_button",
+        "findBy": "description",
+        "findValue": "Back",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whatsapp",
+        "elementName": "camera_button",
+        "findBy": "description",
+        "findValue": "Camera",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whatsapp",
+        "elementName": "emoji_button",
+        "findBy": "description",
+        "findValue": "Emoji",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whatsapp",
+        "elementName": "new_chat_fab",
+        "findBy": "description",
+        "findValue": "New chat",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whatsapp",
+        "elementName": "status_tab",
+        "findBy": "text",
+        "findValue": "Status",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whatsapp",
+        "elementName": "calls_tab",
+        "findBy": "text",
+        "findValue": "Calls",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whatsapp.w4b",
+        "elementName": "search_button",
+        "findBy": "description",
+        "findValue": "Search",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whatsapp.w4b",
+        "elementName": "chat_input",
+        "findBy": "class",
+        "findValue": "EditText",
+        "action": "type"
+    },
+    {
+        "packageName": "com.whatsapp.w4b",
+        "elementName": "send_button",
+        "findBy": "description",
+        "findValue": "Send",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whatsapp.w4b",
+        "elementName": "voice_msg_button",
+        "findBy": "description",
+        "findValue": "Voice Message",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whatsapp.w4b",
+        "elementName": "call_icon",
+        "findBy": "description",
+        "findValue": "Voice call",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whatsapp.w4b",
+        "elementName": "video_call_icon",
+        "findBy": "description",
+        "findValue": "Video call",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whatsapp.w4b",
+        "elementName": "attach_button",
+        "findBy": "description",
+        "findValue": "Attach",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whatsapp.w4b",
+        "elementName": "labels_button",
+        "findBy": "description",
+        "findValue": "Labels",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whatsapp.w4b",
+        "elementName": "quick_replies",
+        "findBy": "text",
+        "findValue": "Quick replies",
+        "action": "click"
+    },
+    {
+        "packageName": "org.telegram.messenger",
+        "elementName": "search_field",
+        "findBy": "description",
+        "findValue": "Search",
+        "action": "click"
+    },
+    {
+        "packageName": "org.telegram.messenger",
+        "elementName": "msg_input",
+        "findBy": "class",
+        "findValue": "EditText",
+        "action": "type"
+    },
+    {
+        "packageName": "org.telegram.messenger",
+        "elementName": "send_button",
+        "findBy": "description",
+        "findValue": "Send",
+        "action": "click"
+    },
+    {
+        "packageName": "org.telegram.messenger",
+        "elementName": "voice_button",
+        "findBy": "description",
+        "findValue": "Voice",
+        "action": "click"
+    },
+    {
+        "packageName": "org.telegram.messenger",
+        "elementName": "call_button",
+        "findBy": "description",
+        "findValue": "Call",
+        "action": "click"
+    },
+    {
+        "packageName": "org.telegram.messenger",
+        "elementName": "video_call_button",
+        "findBy": "description",
+        "findValue": "Video call",
+        "action": "click"
+    },
+    {
+        "packageName": "org.telegram.messenger",
+        "elementName": "attach_button",
+        "findBy": "description",
+        "findValue": "Attach",
+        "action": "click"
+    },
+    {
+        "packageName": "org.telegram.messenger",
+        "elementName": "menu_button",
+        "findBy": "description",
+        "findValue": "Open navigation menu",
+        "action": "click"
+    },
+    {
+        "packageName": "org.telegram.messenger",
+        "elementName": "back_button",
+        "findBy": "description",
+        "findValue": "Back",
+        "action": "click"
+    },
+    {
+        "packageName": "org.telegram.messenger",
+        "elementName": "channel_tab",
+        "findBy": "text",
+        "findValue": "Channels",
+        "action": "click"
+    },
+    {
+        "packageName": "org.telegram.messenger",
+        "elementName": "new_message",
+        "findBy": "description",
+        "findValue": "New Message",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.apps.messaging",
+        "elementName": "compose_button",
+        "findBy": "description",
+        "findValue": "Start chat",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.apps.messaging",
+        "elementName": "contact_input",
+        "findBy": "class",
+        "findValue": "EditText",
+        "action": "type"
+    },
+    {
+        "packageName": "com.google.android.apps.messaging",
+        "elementName": "message_input",
+        "findBy": "id",
+        "findValue": "compose_message_text",
+        "action": "type"
+    },
+    {
+        "packageName": "com.google.android.apps.messaging",
+        "elementName": "send_button",
+        "findBy": "description",
+        "findValue": "Send",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.apps.messaging",
+        "elementName": "search_button",
+        "findBy": "description",
+        "findValue": "Search",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.apps.messaging",
+        "elementName": "conversation_item",
+        "findBy": "class",
+        "findValue": "android.widget.RelativeLayout",
+        "action": "click"
+    },
+    {
+        "packageName": "com.instagram.android",
+        "elementName": "search_tab",
+        "findBy": "description",
+        "findValue": "Search and Explore",
+        "action": "click"
+    },
+    {
+        "packageName": "com.instagram.android",
+        "elementName": "home_tab",
+        "findBy": "description",
+        "findValue": "Home",
+        "action": "click"
+    },
+    {
+        "packageName": "com.instagram.android",
+        "elementName": "reels_tab",
+        "findBy": "description",
+        "findValue": "Reels",
+        "action": "click"
+    },
+    {
+        "packageName": "com.instagram.android",
+        "elementName": "profile_tab",
+        "findBy": "description",
+        "findValue": "Profile",
+        "action": "click"
+    },
+    {
+        "packageName": "com.instagram.android",
+        "elementName": "like_button",
+        "findBy": "description",
+        "findValue": "Like",
+        "action": "click"
+    },
+    {
+        "packageName": "com.instagram.android",
+        "elementName": "comment_input",
+        "findBy": "description",
+        "findValue": "Add a comment",
+        "action": "type"
+    },
+    {
+        "packageName": "com.instagram.android",
+        "elementName": "share_button",
+        "findBy": "description",
+        "findValue": "Share",
+        "action": "click"
+    },
+    {
+        "packageName": "com.instagram.android",
+        "elementName": "follow_button",
+        "findBy": "text",
+        "findValue": "Follow",
+        "action": "click"
+    },
+    {
+        "packageName": "com.instagram.android",
+        "elementName": "story_ring",
+        "findBy": "description",
+        "findValue": "story",
+        "action": "click"
+    },
+    {
+        "packageName": "com.instagram.android",
+        "elementName": "dm_button",
+        "findBy": "description",
+        "findValue": "Direct",
+        "action": "click"
+    },
+    {
+        "packageName": "com.instagram.android",
+        "elementName": "save_button",
+        "findBy": "description",
+        "findValue": "Save",
+        "action": "click"
+    },
+    {
+        "packageName": "com.instagram.android",
+        "elementName": "camera_button",
+        "findBy": "description",
+        "findValue": "Camera",
+        "action": "click"
+    },
+    {
+        "packageName": "com.instagram.android",
+        "elementName": "create_button",
+        "findBy": "description",
+        "findValue": "Create",
+        "action": "click"
+    },
+    {
+        "packageName": "com.instagram.android",
+        "elementName": "post_caption",
+        "findBy": "id",
+        "findValue": "row_feed_comment_textview_layout",
+        "action": "click"
+    },
+    {
+        "packageName": "com.facebook.katana",
+        "elementName": "status_input",
+        "findBy": "text",
+        "findValue": "What's on your mind",
+        "action": "click"
+    },
+    {
+        "packageName": "com.facebook.katana",
+        "elementName": "like_button",
+        "findBy": "description",
+        "findValue": "Like",
+        "action": "click"
+    },
+    {
+        "packageName": "com.facebook.katana",
+        "elementName": "comment_button",
+        "findBy": "description",
+        "findValue": "Comment",
+        "action": "click"
+    },
+    {
+        "packageName": "com.facebook.katana",
+        "elementName": "share_button",
+        "findBy": "description",
+        "findValue": "Share",
+        "action": "click"
+    },
+    {
+        "packageName": "com.facebook.katana",
+        "elementName": "search_field",
+        "findBy": "description",
+        "findValue": "Search",
+        "action": "click"
+    },
+    {
+        "packageName": "com.facebook.katana",
+        "elementName": "notification_tab",
+        "findBy": "description",
+        "findValue": "Notifications",
+        "action": "click"
+    },
+    {
+        "packageName": "com.facebook.katana",
+        "elementName": "messenger_icon",
+        "findBy": "description",
+        "findValue": "Messenger",
+        "action": "click"
+    },
+    {
+        "packageName": "com.facebook.katana",
+        "elementName": "menu_tab",
+        "findBy": "description",
+        "findValue": "Menu",
+        "action": "click"
+    },
+    {
+        "packageName": "com.facebook.katana",
+        "elementName": "marketplace_tab",
+        "findBy": "description",
+        "findValue": "Marketplace",
+        "action": "click"
+    },
+    {
+        "packageName": "com.facebook.katana",
+        "elementName": "story_button",
+        "findBy": "text",
+        "findValue": "Create story",
+        "action": "click"
+    },
+    {
+        "packageName": "com.twitter.android",
+        "elementName": "compose_button",
+        "findBy": "description",
+        "findValue": "Compose",
+        "action": "click"
+    },
+    {
+        "packageName": "com.twitter.android",
+        "elementName": "like_button",
+        "findBy": "description",
+        "findValue": "Like",
+        "action": "click"
+    },
+    {
+        "packageName": "com.twitter.android",
+        "elementName": "retweet_button",
+        "findBy": "description",
+        "findValue": "Repost",
+        "action": "click"
+    },
+    {
+        "packageName": "com.twitter.android",
+        "elementName": "reply_input",
+        "findBy": "class",
+        "findValue": "EditText",
+        "action": "type"
+    },
+    {
+        "packageName": "com.twitter.android",
+        "elementName": "search_field",
+        "findBy": "description",
+        "findValue": "Search",
+        "action": "click"
+    },
+    {
+        "packageName": "com.twitter.android",
+        "elementName": "dm_button",
+        "findBy": "description",
+        "findValue": "Messages",
+        "action": "click"
+    },
+    {
+        "packageName": "com.twitter.android",
+        "elementName": "home_tab",
+        "findBy": "description",
+        "findValue": "Home",
+        "action": "click"
+    },
+    {
+        "packageName": "com.twitter.android",
+        "elementName": "trending_tab",
+        "findBy": "description",
+        "findValue": "Search",
+        "action": "click"
+    },
+    {
+        "packageName": "com.twitter.android",
+        "elementName": "post_button",
+        "findBy": "description",
+        "findValue": "Post",
+        "action": "click"
+    },
+    {
+        "packageName": "com.snapchat.android",
+        "elementName": "camera_button",
+        "findBy": "description",
+        "findValue": "Camera",
+        "action": "click"
+    },
+    {
+        "packageName": "com.snapchat.android",
+        "elementName": "chat_tab",
+        "findBy": "description",
+        "findValue": "Chat",
+        "action": "click"
+    },
+    {
+        "packageName": "com.snapchat.android",
+        "elementName": "stories_tab",
+        "findBy": "description",
+        "findValue": "Stories",
+        "action": "click"
+    },
+    {
+        "packageName": "com.snapchat.android",
+        "elementName": "discover_tab",
+        "findBy": "description",
+        "findValue": "Discover",
+        "action": "click"
+    },
+    {
+        "packageName": "com.snapchat.android",
+        "elementName": "send_button",
+        "findBy": "description",
+        "findValue": "Send",
+        "action": "click"
+    },
+    {
+        "packageName": "com.snapchat.android",
+        "elementName": "snap_button",
+        "findBy": "description",
+        "findValue": "Snap",
+        "action": "click"
+    },
+    {
+        "packageName": "com.snapchat.android",
+        "elementName": "search_field",
+        "findBy": "description",
+        "findValue": "Search",
+        "action": "click"
+    },
+    {
+        "packageName": "com.android.chrome",
+        "elementName": "url_bar",
+        "findBy": "id",
+        "findValue": "url_bar",
+        "action": "click"
+    },
+    {
+        "packageName": "com.android.chrome",
+        "elementName": "tab_button",
+        "findBy": "description",
+        "findValue": "tab",
+        "action": "click"
+    },
+    {
+        "packageName": "com.android.chrome",
+        "elementName": "menu_button",
+        "findBy": "description",
+        "findValue": "More options",
+        "action": "click"
+    },
+    {
+        "packageName": "com.android.chrome",
+        "elementName": "back_button",
+        "findBy": "description",
+        "findValue": "Back",
+        "action": "click"
+    },
+    {
+        "packageName": "com.android.chrome",
+        "elementName": "forward_button",
+        "findBy": "description",
+        "findValue": "Forward",
+        "action": "click"
+    },
+    {
+        "packageName": "com.android.chrome",
+        "elementName": "bookmark_button",
+        "findBy": "description",
+        "findValue": "Bookmark",
+        "action": "click"
+    },
+    {
+        "packageName": "com.android.chrome",
+        "elementName": "new_tab",
+        "findBy": "description",
+        "findValue": "New tab",
+        "action": "click"
+    },
+    {
+        "packageName": "com.android.chrome",
+        "elementName": "close_tab",
+        "findBy": "description",
+        "findValue": "Close",
+        "action": "click"
+    },
+    {
+        "packageName": "com.android.chrome",
+        "elementName": "search_text",
+        "findBy": "id",
+        "findValue": "search_box_text",
+        "action": "type"
+    },
+    {
+        "packageName": "com.android.chrome",
+        "elementName": "downloads",
+        "findBy": "text",
+        "findValue": "Downloads",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.youtube",
+        "elementName": "search_button",
+        "findBy": "description",
+        "findValue": "Search",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.youtube",
+        "elementName": "play_button",
+        "findBy": "description",
+        "findValue": "Play",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.youtube",
+        "elementName": "pause_button",
+        "findBy": "description",
+        "findValue": "Pause",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.youtube",
+        "elementName": "skip_ad",
+        "findBy": "text",
+        "findValue": "Skip",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.youtube",
+        "elementName": "like_button",
+        "findBy": "description",
+        "findValue": "like",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.youtube",
+        "elementName": "dislike_button",
+        "findBy": "description",
+        "findValue": "dislike",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.youtube",
+        "elementName": "subscribe_button",
+        "findBy": "text",
+        "findValue": "Subscribe",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.youtube",
+        "elementName": "share_button",
+        "findBy": "description",
+        "findValue": "Share",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.youtube",
+        "elementName": "fullscreen",
+        "findBy": "description",
+        "findValue": "full screen",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.youtube",
+        "elementName": "captions_button",
+        "findBy": "description",
+        "findValue": "Captions",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.youtube",
+        "elementName": "home_tab",
+        "findBy": "description",
+        "findValue": "Home",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.youtube",
+        "elementName": "shorts_tab",
+        "findBy": "description",
+        "findValue": "Shorts",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.youtube",
+        "elementName": "subscriptions_tab",
+        "findBy": "description",
+        "findValue": "Subscriptions",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.youtube",
+        "elementName": "library_tab",
+        "findBy": "description",
+        "findValue": "You",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.youtube",
+        "elementName": "search_input",
+        "findBy": "id",
+        "findValue": "search_edit_text",
+        "action": "type"
+    },
+    {
+        "packageName": "com.google.android.youtube",
+        "elementName": "mini_player",
+        "findBy": "id",
+        "findValue": "mini_player",
+        "action": "click"
+    },
+    {
+        "packageName": "com.mxtech.videoplayer.ad",
+        "elementName": "play_button",
+        "findBy": "description",
+        "findValue": "Play",
+        "action": "click"
+    },
+    {
+        "packageName": "com.mxtech.videoplayer.ad",
+        "elementName": "pause_button",
+        "findBy": "description",
+        "findValue": "Pause",
+        "action": "click"
+    },
+    {
+        "packageName": "com.mxtech.videoplayer.ad",
+        "elementName": "fullscreen",
+        "findBy": "description",
+        "findValue": "Full screen",
+        "action": "click"
+    },
+    {
+        "packageName": "com.mxtech.videoplayer.ad",
+        "elementName": "subtitle_button",
+        "findBy": "description",
+        "findValue": "Subtitle",
+        "action": "click"
+    },
+    {
+        "packageName": "com.mxtech.videoplayer.ad",
+        "elementName": "lock_button",
+        "findBy": "description",
+        "findValue": "Lock",
+        "action": "click"
+    },
+    {
+        "packageName": "com.mxtech.videoplayer.ad",
+        "elementName": "next_button",
+        "findBy": "description",
+        "findValue": "Next",
+        "action": "click"
+    },
+    {
+        "packageName": "com.mxtech.videoplayer.ad",
+        "elementName": "audio_track",
+        "findBy": "description",
+        "findValue": "Audio track",
+        "action": "click"
+    },
+    {
+        "packageName": "com.mxtech.videoplayer.ad",
+        "elementName": "resize_button",
+        "findBy": "description",
+        "findValue": "Resize",
+        "action": "click"
+    },
+    {
+        "packageName": "org.videolan.vlc",
+        "elementName": "play_button",
+        "findBy": "description",
+        "findValue": "Play",
+        "action": "click"
+    },
+    {
+        "packageName": "org.videolan.vlc",
+        "elementName": "pause_button",
+        "findBy": "description",
+        "findValue": "Pause",
+        "action": "click"
+    },
+    {
+        "packageName": "org.videolan.vlc",
+        "elementName": "fullscreen",
+        "findBy": "description",
+        "findValue": "Full screen",
+        "action": "click"
+    },
+    {
+        "packageName": "org.videolan.vlc",
+        "elementName": "subtitle_button",
+        "findBy": "description",
+        "findValue": "Subtitle",
+        "action": "click"
+    },
+    {
+        "packageName": "org.videolan.vlc",
+        "elementName": "audio_track",
+        "findBy": "description",
+        "findValue": "Audio track",
+        "action": "click"
+    },
+    {
+        "packageName": "org.videolan.vlc",
+        "elementName": "speed_button",
+        "findBy": "description",
+        "findValue": "Playback speed",
+        "action": "click"
+    },
+    {
+        "packageName": "org.videolan.vlc",
+        "elementName": "equalizer",
+        "findBy": "description",
+        "findValue": "Equalizer",
+        "action": "click"
+    },
+    {
+        "packageName": "org.videolan.vlc",
+        "elementName": "lock_button",
+        "findBy": "description",
+        "findValue": "Lock",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.dialer",
+        "elementName": "dial_pad",
+        "findBy": "description",
+        "findValue": "key pad",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.dialer",
+        "elementName": "call_button",
+        "findBy": "description",
+        "findValue": "dial",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.dialer",
+        "elementName": "contacts_tab",
+        "findBy": "text",
+        "findValue": "Contacts",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.dialer",
+        "elementName": "recent_tab",
+        "findBy": "text",
+        "findValue": "Recents",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.dialer",
+        "elementName": "search_field",
+        "findBy": "description",
+        "findValue": "Search",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.dialer",
+        "elementName": "voicemail_tab",
+        "findBy": "text",
+        "findValue": "Voicemail",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.dialer",
+        "elementName": "favorites_tab",
+        "findBy": "text",
+        "findValue": "Favorites",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.dialer",
+        "elementName": "speaker_button",
+        "findBy": "description",
+        "findValue": "Speaker",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.dialer",
+        "elementName": "mute_button",
+        "findBy": "description",
+        "findValue": "Mute",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.dialer",
+        "elementName": "end_call",
+        "findBy": "description",
+        "findValue": "End call",
+        "action": "click"
+    },
+    {
+        "packageName": "com.sec.android.app.camera",
+        "elementName": "shutter_button",
+        "findBy": "description",
+        "findValue": "Shutter",
+        "action": "click"
+    },
+    {
+        "packageName": "com.sec.android.app.camera",
+        "elementName": "switch_camera",
+        "findBy": "description",
+        "findValue": "Switch camera",
+        "action": "click"
+    },
+    {
+        "packageName": "com.sec.android.app.camera",
+        "elementName": "flash_toggle",
+        "findBy": "description",
+        "findValue": "Flash",
+        "action": "click"
+    },
+    {
+        "packageName": "com.sec.android.app.camera",
+        "elementName": "video_mode",
+        "findBy": "text",
+        "findValue": "VIDEO",
+        "action": "click"
+    },
+    {
+        "packageName": "com.sec.android.app.camera",
+        "elementName": "photo_mode",
+        "findBy": "text",
+        "findValue": "PHOTO",
+        "action": "click"
+    },
+    {
+        "packageName": "com.sec.android.app.camera",
+        "elementName": "timer_toggle",
+        "findBy": "description",
+        "findValue": "Timer",
+        "action": "click"
+    },
+    {
+        "packageName": "com.sec.android.app.camera",
+        "elementName": "gallery_preview",
+        "findBy": "description",
+        "findValue": "Gallery",
+        "action": "click"
+    },
+    {
+        "packageName": "com.sec.android.app.camera",
+        "elementName": "settings",
+        "findBy": "description",
+        "findValue": "Settings",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.apps.photos",
+        "elementName": "search_field",
+        "findBy": "description",
+        "findValue": "Search",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.apps.photos",
+        "elementName": "share_button",
+        "findBy": "description",
+        "findValue": "Share",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.apps.photos",
+        "elementName": "delete_button",
+        "findBy": "description",
+        "findValue": "Delete",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.apps.photos",
+        "elementName": "edit_button",
+        "findBy": "description",
+        "findValue": "Edit",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.apps.photos",
+        "elementName": "photos_tab",
+        "findBy": "text",
+        "findValue": "Photos",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.apps.photos",
+        "elementName": "library_tab",
+        "findBy": "text",
+        "findValue": "Library",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.apps.photos",
+        "elementName": "albums_tab",
+        "findBy": "text",
+        "findValue": "Albums",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.apps.photos",
+        "elementName": "trash_button",
+        "findBy": "description",
+        "findValue": "Move to trash",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.apps.photos",
+        "elementName": "info_button",
+        "findBy": "description",
+        "findValue": "Details",
+        "action": "click"
+    },
+    {
+        "packageName": "com.android.settings",
+        "elementName": "search_field",
+        "findBy": "description",
+        "findValue": "Search settings",
+        "action": "click"
+    },
+    {
+        "packageName": "com.android.settings",
+        "elementName": "wifi_item",
+        "findBy": "text",
+        "findValue": "Wi-Fi",
+        "action": "click"
+    },
+    {
+        "packageName": "com.android.settings",
+        "elementName": "bluetooth_item",
+        "findBy": "text",
+        "findValue": "Bluetooth",
+        "action": "click"
+    },
+    {
+        "packageName": "com.android.settings",
+        "elementName": "display_item",
+        "findBy": "text",
+        "findValue": "Display",
+        "action": "click"
+    },
+    {
+        "packageName": "com.android.settings",
+        "elementName": "sound_item",
+        "findBy": "text",
+        "findValue": "Sound",
+        "action": "click"
+    },
+    {
+        "packageName": "com.android.settings",
+        "elementName": "battery_item",
+        "findBy": "text",
+        "findValue": "Battery",
+        "action": "click"
+    },
+    {
+        "packageName": "com.android.settings",
+        "elementName": "apps_item",
+        "findBy": "text",
+        "findValue": "Apps",
+        "action": "click"
+    },
+    {
+        "packageName": "com.android.settings",
+        "elementName": "accessibility_item",
+        "findBy": "text",
+        "findValue": "Accessibility",
+        "action": "click"
+    },
+    {
+        "packageName": "com.android.settings",
+        "elementName": "storage_item",
+        "findBy": "text",
+        "findValue": "Storage",
+        "action": "click"
+    },
+    {
+        "packageName": "com.android.settings",
+        "elementName": "about_item",
+        "findBy": "text",
+        "findValue": "About phone",
+        "action": "click"
+    },
+    {
+        "packageName": "com.android.settings",
+        "elementName": "navigation_back",
+        "findBy": "description",
+        "findValue": "Navigate up",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.deskclock",
+        "elementName": "alarm_tab",
+        "findBy": "description",
+        "findValue": "Alarm",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.deskclock",
+        "elementName": "timer_tab",
+        "findBy": "description",
+        "findValue": "Timer",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.deskclock",
+        "elementName": "stopwatch_tab",
+        "findBy": "description",
+        "findValue": "Stopwatch",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.deskclock",
+        "elementName": "add_alarm",
+        "findBy": "description",
+        "findValue": "Add alarm",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.deskclock",
+        "elementName": "start_button",
+        "findBy": "description",
+        "findValue": "Start",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.deskclock",
+        "elementName": "stop_button",
+        "findBy": "description",
+        "findValue": "Stop",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.deskclock",
+        "elementName": "reset_button",
+        "findBy": "description",
+        "findValue": "Reset",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.deskclock",
+        "elementName": "lap_button",
+        "findBy": "description",
+        "findValue": "Lap",
+        "action": "click"
+    },
+    {
+        "packageName": "com.flipkart.android",
+        "elementName": "search_field",
+        "findBy": "description",
+        "findValue": "Search",
+        "action": "click"
+    },
+    {
+        "packageName": "com.flipkart.android",
+        "elementName": "product_title",
+        "findBy": "id",
+        "findValue": "product_title",
+        "action": "click"
+    },
+    {
+        "packageName": "com.flipkart.android",
+        "elementName": "price_text",
+        "findBy": "id",
+        "findValue": "product_price",
+        "action": "click"
+    },
+    {
+        "packageName": "com.flipkart.android",
+        "elementName": "add_to_cart",
+        "findBy": "text",
+        "findValue": "Add to Cart",
+        "action": "click"
+    },
+    {
+        "packageName": "com.flipkart.android",
+        "elementName": "buy_now",
+        "findBy": "text",
+        "findValue": "Buy Now",
+        "action": "click"
+    },
+    {
+        "packageName": "com.flipkart.android",
+        "elementName": "cart_icon",
+        "findBy": "description",
+        "findValue": "Cart",
+        "action": "click"
+    },
+    {
+        "packageName": "com.flipkart.android",
+        "elementName": "wishlist_button",
+        "findBy": "description",
+        "findValue": "Wishlist",
+        "action": "click"
+    },
+    {
+        "packageName": "com.flipkart.android",
+        "elementName": "filter_button",
+        "findBy": "text",
+        "findValue": "Filters",
+        "action": "click"
+    },
+    {
+        "packageName": "com.flipkart.android",
+        "elementName": "sort_button",
+        "findBy": "text",
+        "findValue": "Sort",
+        "action": "click"
+    },
+    {
+        "packageName": "com.flipkart.android",
+        "elementName": "search_input",
+        "findBy": "class",
+        "findValue": "EditText",
+        "action": "type"
+    },
+    {
+        "packageName": "com.application.zomato",
+        "elementName": "search_field",
+        "findBy": "description",
+        "findValue": "Search",
+        "action": "click"
+    },
+    {
+        "packageName": "com.application.zomato",
+        "elementName": "restaurant_name",
+        "findBy": "id",
+        "findValue": "restaurant_name",
+        "action": "click"
+    },
+    {
+        "packageName": "com.application.zomato",
+        "elementName": "add_button",
+        "findBy": "text",
+        "findValue": "ADD",
+        "action": "click"
+    },
+    {
+        "packageName": "com.application.zomato",
+        "elementName": "cart_button",
+        "findBy": "description",
+        "findValue": "Cart",
+        "action": "click"
+    },
+    {
+        "packageName": "com.application.zomato",
+        "elementName": "order_button",
+        "findBy": "text",
+        "findValue": "Place Order",
+        "action": "click"
+    },
+    {
+        "packageName": "com.application.zomato",
+        "elementName": "promo_input",
+        "findBy": "text",
+        "findValue": "Apply Coupon",
+        "action": "click"
+    },
+    {
+        "packageName": "com.application.zomato",
+        "elementName": "menu_item",
+        "findBy": "id",
+        "findValue": "menu_item_name",
+        "action": "click"
+    },
+    {
+        "packageName": "com.application.zomato",
+        "elementName": "search_input",
+        "findBy": "class",
+        "findValue": "EditText",
+        "action": "type"
+    },
+    {
+        "packageName": "com.application.zomato",
+        "elementName": "dining_tab",
+        "findBy": "text",
+        "findValue": "Dining",
+        "action": "click"
+    },
+    {
+        "packageName": "com.application.zomato",
+        "elementName": "delivery_tab",
+        "findBy": "text",
+        "findValue": "Delivery",
+        "action": "click"
+    },
+    {
+        "packageName": "in.swiggy.android",
+        "elementName": "search_field",
+        "findBy": "description",
+        "findValue": "Search",
+        "action": "click"
+    },
+    {
+        "packageName": "in.swiggy.android",
+        "elementName": "dish_name",
+        "findBy": "id",
+        "findValue": "dish_name",
+        "action": "click"
+    },
+    {
+        "packageName": "in.swiggy.android",
+        "elementName": "add_button",
+        "findBy": "text",
+        "findValue": "ADD",
+        "action": "click"
+    },
+    {
+        "packageName": "in.swiggy.android",
+        "elementName": "cart_icon",
+        "findBy": "description",
+        "findValue": "Cart",
+        "action": "click"
+    },
+    {
+        "packageName": "in.swiggy.android",
+        "elementName": "checkout_button",
+        "findBy": "text",
+        "findValue": "Checkout",
+        "action": "click"
+    },
+    {
+        "packageName": "in.swiggy.android",
+        "elementName": "coupon_input",
+        "findBy": "text",
+        "findValue": "Apply Coupon",
+        "action": "click"
+    },
+    {
+        "packageName": "in.swiggy.android",
+        "elementName": "search_input",
+        "findBy": "class",
+        "findValue": "EditText",
+        "action": "type"
+    },
+    {
+        "packageName": "in.swiggy.android",
+        "elementName": "instamart_tab",
+        "findBy": "text",
+        "findValue": "Instamart",
+        "action": "click"
+    },
+    {
+        "packageName": "in.swiggy.android",
+        "elementName": "food_tab",
+        "findBy": "text",
+        "findValue": "Food",
+        "action": "click"
+    },
+    {
+        "packageName": "com.rapido.passenger",
+        "elementName": "pickup_field",
+        "findBy": "text",
+        "findValue": "Enter pickup",
+        "action": "click"
+    },
+    {
+        "packageName": "com.rapido.passenger",
+        "elementName": "drop_field",
+        "findBy": "text",
+        "findValue": "Enter drop",
+        "action": "click"
+    },
+    {
+        "packageName": "com.rapido.passenger",
+        "elementName": "bike_option",
+        "findBy": "text",
+        "findValue": "Bike",
+        "action": "click"
+    },
+    {
+        "packageName": "com.rapido.passenger",
+        "elementName": "auto_option",
+        "findBy": "text",
+        "findValue": "Auto",
+        "action": "click"
+    },
+    {
+        "packageName": "com.rapido.passenger",
+        "elementName": "book_button",
+        "findBy": "text",
+        "findValue": "Book",
+        "action": "click"
+    },
+    {
+        "packageName": "com.rapido.passenger",
+        "elementName": "cancel_button",
+        "findBy": "text",
+        "findValue": "Cancel",
+        "action": "click"
+    },
+    {
+        "packageName": "com.rapido.passenger",
+        "elementName": "driver_name",
+        "findBy": "id",
+        "findValue": "driver_name",
+        "action": "click"
+    },
+    {
+        "packageName": "com.rapido.passenger",
+        "elementName": "rate_button",
+        "findBy": "text",
+        "findValue": "Rate",
+        "action": "click"
+    },
+    {
+        "packageName": "com.rapido.passenger",
+        "elementName": "search_input",
+        "findBy": "class",
+        "findValue": "EditText",
+        "action": "type"
+    },
+    {
+        "packageName": "com.ubercab",
+        "elementName": "destination_field",
+        "findBy": "text",
+        "findValue": "Where to",
+        "action": "click"
+    },
+    {
+        "packageName": "com.ubercab",
+        "elementName": "book_button",
+        "findBy": "text",
+        "findValue": "Confirm",
+        "action": "click"
+    },
+    {
+        "packageName": "com.ubercab",
+        "elementName": "cancel_button",
+        "findBy": "text",
+        "findValue": "Cancel",
+        "action": "click"
+    },
+    {
+        "packageName": "com.ubercab",
+        "elementName": "schedule_button",
+        "findBy": "text",
+        "findValue": "Schedule",
+        "action": "click"
+    },
+    {
+        "packageName": "com.ubercab",
+        "elementName": "ride_options",
+        "findBy": "description",
+        "findValue": "ride options",
+        "action": "click"
+    },
+    {
+        "packageName": "com.ubercab",
+        "elementName": "search_input",
+        "findBy": "class",
+        "findValue": "EditText",
+        "action": "type"
+    },
+    {
+        "packageName": "com.ubercab",
+        "elementName": "rate_button",
+        "findBy": "text",
+        "findValue": "Rate",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whereismytrain.android",
+        "elementName": "search_field",
+        "findBy": "class",
+        "findValue": "EditText",
+        "action": "type"
+    },
+    {
+        "packageName": "com.whereismytrain.android",
+        "elementName": "train_number",
+        "findBy": "id",
+        "findValue": "train_number",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whereismytrain.android",
+        "elementName": "train_name",
+        "findBy": "id",
+        "findValue": "train_name",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whereismytrain.android",
+        "elementName": "pnr_input",
+        "findBy": "text",
+        "findValue": "PNR",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whereismytrain.android",
+        "elementName": "station_field",
+        "findBy": "text",
+        "findValue": "Station",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whereismytrain.android",
+        "elementName": "live_status",
+        "findBy": "text",
+        "findValue": "Live Status",
+        "action": "click"
+    },
+    {
+        "packageName": "com.whereismytrain.android",
+        "elementName": "schedule_tab",
+        "findBy": "text",
+        "findValue": "Schedule",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.gm",
+        "elementName": "compose_button",
+        "findBy": "description",
+        "findValue": "Compose",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.gm",
+        "elementName": "search_field",
+        "findBy": "description",
+        "findValue": "Search",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.gm",
+        "elementName": "to_field",
+        "findBy": "description",
+        "findValue": "To",
+        "action": "type"
+    },
+    {
+        "packageName": "com.google.android.gm",
+        "elementName": "subject_field",
+        "findBy": "description",
+        "findValue": "Subject",
+        "action": "type"
+    },
+    {
+        "packageName": "com.google.android.gm",
+        "elementName": "body_field",
+        "findBy": "description",
+        "findValue": "Compose email",
+        "action": "type"
+    },
+    {
+        "packageName": "com.google.android.gm",
+        "elementName": "send_button",
+        "findBy": "description",
+        "findValue": "Send",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.gm",
+        "elementName": "inbox_tab",
+        "findBy": "text",
+        "findValue": "Inbox",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.gm",
+        "elementName": "menu_button",
+        "findBy": "description",
+        "findValue": "Open navigation drawer",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.gm",
+        "elementName": "delete_button",
+        "findBy": "description",
+        "findValue": "Delete",
+        "action": "click"
+    },
+    {
+        "packageName": "com.google.android.gm",
+        "elementName": "reply_button",
+        "findBy": "description",
+        "findValue": "Reply",
+        "action": "click"
+    }
+]

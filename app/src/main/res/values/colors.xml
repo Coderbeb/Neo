@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Background Colors -->
+    <color name="background_dark">#121212</color>
+    <color name="surface_dark">#1E1E1E</color>
+    <color name="card_dark">#252525</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="text_tertiary">#808080</color>
+
+    <!-- Status Colors -->
+    <color name="status_green">#4CAF50</color>
+    <color name="status_red">#FF4444</color>
+    <color name="status_yellow">#FFAA00</color>
+    <color name="status_grey">#888888</color>
+
+    <!-- Accent -->
+    <color name="accent_green">#4CAF50</color>
+    <color name="accent_green_dark">#388E3C</color>
+
+    <!-- Button Colors -->
+    <color name="button_outline">#4CAF50</color>
+    <color name="button_disabled">#555555</color>
+
+    <!-- Log Colors -->
+    <color name="log_info">#64B5F6</color>
+    <color name="log_success">#81C784</color>
+    <color name="log_warning">#FFD54F</color>
+    <color name="log_error">#EF5350</color>
+    <color name="log_system">#90CAF9</color>
+    <color name="log_data">#CE93D8</color>
+    <color name="log_timestamp">#666666</color>
+    <color name="log_category_bg">#333333</color>
+
+    <!-- Misc -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

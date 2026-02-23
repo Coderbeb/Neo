@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Padding & Margins -->
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="section_spacing">24dp</dimen>
+    <dimen name="button_spacing">16dp</dimen>
+    <dimen name="status_spacing">8dp</dimen>
+
+    <!-- Button Sizes -->
+    <dimen name="button_height_primary">72dp</dimen>
+    <dimen name="button_height_secondary">64dp</dimen>
+    <dimen name="button_height_small">48dp</dimen>
+
+    <!-- Text Sizes -->
+    <dimen name="text_title">36sp</dimen>
+    <dimen name="text_tagline">14sp</dimen>
+    <dimen name="text_status">16sp</dimen>
+    <dimen name="text_button_primary">18sp</dimen>
+    <dimen name="text_button_secondary">16sp</dimen>
+    <dimen name="text_button_small">12sp</dimen>
+    <dimen name="text_log_message">13sp</dimen>
+    <dimen name="text_log_time">11sp</dimen>
+    <dimen name="text_log_category">10sp</dimen>
+    <dimen name="text_status_label">12sp</dimen>
+
+    <!-- Status Circle -->
+    <dimen name="status_circle_size">16dp</dimen>
+
+    <!-- Logs -->
+    <dimen name="log_section_height">300dp</dimen>
+    <dimen name="log_item_padding_vertical">6dp</dimen>
+    <dimen name="log_item_padding_horizontal">8dp</dimen>
+    <dimen name="log_category_padding_horizontal">6dp</dimen>
+    <dimen name="log_category_padding_vertical">2dp</dimen>
+    <dimen name="log_category_corner_radius">4dp</dimen>
+</resources>
